@@ -1,5 +1,5 @@
 frontend:
-  image: ghcr.io/maprva/yesterdays:7f557e0
+  image: ghcr.io/maprva/yesterdays:cfd31fc
   pullPolicy: IfNotPresent
   replicaCount: 3
   resources:
